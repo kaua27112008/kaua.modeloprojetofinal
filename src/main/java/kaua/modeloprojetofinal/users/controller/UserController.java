@@ -1,16 +1,16 @@
-package seunomeaqui.modeloprojetofinal.users.controller;
+package kaua.modeloprojetofinal.users.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import seunomeaqui.modeloprojetofinal.users.dto.UserCreateDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserResponseDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserUpdateEmailDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserUpdateNameDTO;
-import seunomeaqui.modeloprojetofinal.users.services.UserCreateService;
-import seunomeaqui.modeloprojetofinal.users.services.UserDeleteService;
-import seunomeaqui.modeloprojetofinal.users.services.UserQueryService;
-import seunomeaqui.modeloprojetofinal.users.services.UserUpdateService;
+import kaua.modeloprojetofinal.users.dto.UserCreateDTO;
+import kaua.modeloprojetofinal.users.dto.UserResponseDTO;
+import kaua.modeloprojetofinal.users.dto.UserUpdateEmailDTO;
+import kaua.modeloprojetofinal.users.dto.UserUpdateNameDTO;
+import kaua.modeloprojetofinal.users.services.UserCreateService;
+import kaua.modeloprojetofinal.users.services.UserDeleteService;
+import kaua.modeloprojetofinal.users.services.UserQueryService;
+import kaua.modeloprojetofinal.users.services.UserUpdateService;
 
 import java.util.List;
 

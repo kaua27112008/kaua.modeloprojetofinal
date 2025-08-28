@@ -1,13 +1,12 @@
-package seunomeaqui.modeloprojetofinal.users.services;
+package kaua.modeloprojetofinal.users.services;
 
+import kaua.modeloprojetofinal.users.repositories.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import seunomeaqui.modeloprojetofinal.users.dto.UserResponseDTO;
-import seunomeaqui.modeloprojetofinal.users.repositories.UserRepository;
-import seunomeaqui.modeloprojetofinal.users.services.UserMapper.UserMapper;
+import kaua.modeloprojetofinal.users.dto.UserResponseDTO;
+import kaua.modeloprojetofinal.users.services.UserMapper.UserMapper;
 
 import java.util.List;
-import java.util.stream.Collectors;
 
 @Service
 @RequiredArgsConstructor

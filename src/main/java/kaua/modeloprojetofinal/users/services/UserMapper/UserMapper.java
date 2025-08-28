@@ -1,8 +1,8 @@
-package seunomeaqui.modeloprojetofinal.users.services.UserMapper;
+package kaua.modeloprojetofinal.users.services.UserMapper;
 
-import seunomeaqui.modeloprojetofinal.users.dto.UserCreateDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserResponseDTO;
-import seunomeaqui.modeloprojetofinal.users.entities.User;
+import kaua.modeloprojetofinal.users.dto.UserCreateDTO;
+import kaua.modeloprojetofinal.users.dto.UserResponseDTO;
+import kaua.modeloprojetofinal.users.entities.User;
 
 public class UserMapper {
 

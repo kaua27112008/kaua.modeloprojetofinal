@@ -1,4 +1,4 @@
-package seunomeaqui.modeloprojetofinal.users.entities;
+package kaua.modeloprojetofinal.users.entities;
 
 
 import jakarta.persistence.*;
